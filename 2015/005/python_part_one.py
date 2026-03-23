@@ -1,4 +1,4 @@
-import common
+import os
 
 
 def is_nice(test):
@@ -24,10 +24,14 @@ def is_nice(test):
 
 
 if __name__ == "__main__":
-    for input_file in common.inputs:
+    for input_file in [os.path.join("inputs", "example_input.txt"),
+          os.path.join("inputs", "real_input.txt")]:
         nices = 0
-        for line in common.read_file(input_file):
-            if is_nice(line):
-                nices += 1
+        with open(input_file, "r") as fin:
+            for line in fin.readlines():
+                line = line.strip()
 
-        print(nices)
+                if is_nice(line):
+                    nices += 1
+
+            print(nices)
