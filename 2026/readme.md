@@ -12,4 +12,4 @@ Solutions Added
 ---------------
 
 - Day 1: [Dusty Shed](./001/)
-
+- Day 2: [Fulminating Farmland](./002/)

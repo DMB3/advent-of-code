@@ -19,4 +19,4 @@ Years Added
 - [2023](./2023/) 13 out of 50 stars collected
 - [2024](./2024/) 11 out of 50 stars collected
 - [2025](./2025/) 10 out of 24 stars collected
-- [2026](./2026/) 2 out of 24 stars collected
+- [2026](./2026/) 3 out of 24 stars collected
