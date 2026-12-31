@@ -19,12 +19,12 @@ class RepeatingPattern(object):
 
             the_index += 1
 
-def get_travelled_distance(instructions):
+def get_travelled_distance(repeating, instructions):
     current_location = 0
     travelled_distance = 0
     for instruction in instructions:
         # print("Instruction is", instruction)
-        next_location = repeating_pattern.next_index_of(instruction, current_location)
+        next_location = repeating.next_index_of(instruction, current_location)
         # print("Next location is", next_location)
         travelled_distance += (next_location - current_location)
         current_location = next_location
@@ -36,4 +36,4 @@ if __name__ == "__main__":
 
     for input_file in common.inputs:
         for line in common.read_file(input_file):
-            print(line, "\n\tTotal travel distance was", get_travelled_distance(line))
+            print(line, "\n\tTotal travel distance was", get_travelled_distance(repeating_pattern, line))
